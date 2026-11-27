@@ -26,8 +26,8 @@ import sys
 # The image is rendered at build time by gen.py and committed next to
 # this file.  Its sha256 is pinned here so a stale or truncated copy is
 # caught loudly instead of being submitted silently.
-EXPECTED_SHA256 = "be6c56727f5cd71805b6f93e7490a940c5e8e701f2119a2688cdf080b4968065"
-EXPECTED_BYTES = 165404
+EXPECTED_SHA256 = "039237efe1a59ea7f1a64dc1a657b22e3917585b0cf418e0da360b30082dc473"
+EXPECTED_BYTES = 166873
 MAX_BYTES = 1048576  # 1 MiB, the bounty cap
 SOURCE_NAME = "entry.png"
 OUTPUT_NAME = "entry.png"

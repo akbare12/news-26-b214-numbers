@@ -152,12 +152,12 @@ STRIP = [("$83.32", "WTI"), ("113", "DRONES"), ("77,000", "UK MIGRATION"),
          ("60 mph", "WINDS"), ("$149.30", "NVIDIA"), ("9", "GAZA DEAD")]
 
 REGIONS = [("EUROPE", 12, (44, 78, 120)), ("AMERICAS", 7, (178, 90, 60)),
-           ("MIDDLE EAST", 6, (178, 34, 34)), ("ASIA", 5, (90, 140, 90)),
-           ("GLOBAL", 5, (120, 90, 160)), ("OCEANIA", 2, (40, 140, 170)),
+           ("MIDDLE EAST", 6, (178, 34, 34)), ("ASIA", 4, (90, 140, 90)),
+           ("GLOBAL", 5, (120, 90, 160)), ("OCEANIA", 3, (40, 140, 170)),
            ("AFRICA", 1, (200, 150, 40))]
 
 UTC_ITEMS = [("07:45", "Bangkok depot blast"), ("07:50", "Norse suspends flights"),
-             ("09:30", "UK migration release"), ("10:00", "NYC wind warning"),
+             ("09:30", "UK migration release"), ("15:00", "NYC wind warning"),
              ("16:00", "Spain vote explainer")]
 
 HEROES = [
@@ -174,10 +174,10 @@ HEROES = [
               "supertanker among them. Claim unverified.",
          why="An unverified claim at the world's oil chokepoint; "
              "Brent rose to $93.8 a barrel.",
-         stat="2M BARRELS  ·  BRENT $93.8", src="Reuters / UKMTO"),
+         stat="2M BARRELS  ·  BRENT $93.8", src="Reuters"),
     dict(num=3, tag="MARKETS", badge="[C]", kind="chart",
          head="MARKETS REBOUND AS TARIFF SALVO LOOKS TAMER",
-         deck="Stocks in Europe and Asia rise as new US tariffs will not stack on "
+         deck="Stocks in Europe and Asia rose as new US tariffs will not stack on "
               "July duties; Wall Street shut for Thanksgiving.",
          why="The feared global trade shock eases; hearings set for 25 Jan, "
              "rollout likely Feb/Mar.",
@@ -218,13 +218,15 @@ CARDS = [
          head="NORSE AIRLINE GROUNDS ALL FLIGHTS",
          deck="Norse Atlantic suspends all flights and warns of bankruptcy "
               "without urgent funding.", src="Reuters"),
-    dict(num=12, tag="LONDON", badge="[C]", kind="shop",
-         head="POUNDLAND INTO ADMINISTRATION; 11,000 JOBS AT RISK",
-         deck="Discount chain enters administration as high-street troubles deepen.",
-         src="BBC"),
-    dict(num=13, tag="KUALA LUMPUR", badge="[C]", kind="court",
-         head="MALAYSIA SUES GOOGLE FOR $146M",
-         deck="Malaysia sues Google over harmful content on its platforms.",
+    dict(num=12, tag="TASMANIA", badge="[C]", kind="blast",
+         head="FLINDERS ISLAND WILDFIRE DESTROYS HOMES",
+         deck="Wildfire burns 14,000 hectares; at least six homes damaged or "
+              "destroyed.",
+         src="AAP"),
+    dict(num=13, tag="UKRAINE", badge="[C]", kind="missile",
+         head="ZELENSKIY WARNS OF NEW RUSSIAN MASS STRIKE",
+         deck="Zelenskiy says Russia is preparing a new mass strike in the "
+              "coming days.",
          src="Reuters"),
     dict(num=14, tag="NAIROBI", badge="[C]", kind="clinic",
          head="KENYA COURT HALTS US-BACKED EBOLA FACILITY",
@@ -244,13 +246,13 @@ ALSO = [
     (19, "Schaeffler sells India unit stake, $330m", "[C]", "Reuters"),
     (20, "QBE premiums rise 9% over nine months", "[C]", "Reuters"),
     (21, "Trump demands probe into GDP data", "[C]", "Reuters"),
-    (22, "Merz: Russia's aims go beyond Ukraine", "[C]", "Reuters"),
+    (22, "Merz: Russia aims go beyond Ukraine \u00b7 25 Nov", "[C]", "Reuters"),
     (23, "Copernicus: longest run above 2C warming", "[C]", "Reuters"),
     (24, "Nvidia halts AI server sales to 4 states", "[R]", "Reuters"),
-    (25, "US Bitcoin funds hit a record $4.94bn", "[C]", "Reuters"),
+    (25, "US Bitcoin funds hit a record $4.94bn \u00b7 25 Nov", "[C]", "Reuters"),
     (26, "Kushner calls Putin a significant figure", "[C]", "Reuters"),
-    (27, "UKMTO: blast off Dubai, crew safe", "[C]", "UKMTO"),
-    (28, "Ukraine drones hit Savasleyka base", "[C]", "Reuters"),
+    (27, "UKMTO: blast off Dubai, crew safe \u00b7 25 Nov", "[C]", "UKMTO"),
+    (28, "Ukraine drones hit Savasleyka base \u00b7 25 Nov", "[C]", "Reuters"),
     (29, "Couple killed in Kharkiv apartment strike", "[C]", "Reuters"),
     (30, "18 wounded in Kryvyi Rih strike", "[C]", "Reuters"),
     (31, "Cargo ship near Odesa reportedly hit", "[R]", "Reuters"),
@@ -651,7 +653,7 @@ def render():
 
     # --- footer ---
     f_f = font(SANS, 8)
-    foot = ("Sources: Reuters - AP - BBC - NBC - Al Jazeera - UKMTO - KCNA - Fiji MFA - "
+    foot = ("Sources: Reuters - AP - AAP - NBC - Al Jazeera - UKMTO - KCNA - Fiji MFA - "
             "Civitas Times - ONS  |  Thursday 26 November 2026  |  All times UTC")
     assert text_w(foot, f_f) <= CW
     d.text((MX + (CW - text_w(foot, f_f)) / 2, 1015), foot, font=f_f, fill=GREY)
